@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.techpulse.techpulse",
+      "sha256_cert_fingerprints": [
+        "73:1C:16:8E:70:17:0E:8C:B3:A4:6E:76:A8:21:05:E6:89:EE:51:AA:E1:E9:43:0D:49:88:16:9A:CB:21:71:B9"
+      ]
+    }
+  }
+]
